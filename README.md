@@ -2,6 +2,8 @@
 
 # Deep-Learning-On-Point-Clouds
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 A curated list of **primary sources** involving papers, books, blogs on the research theme *applying deep learning on point cloud data*. Moreover, I will try to summarize these primary sources with a note. 
 
 For papers, each note will try to summarize the basic background, main proposals, key components of the proposals, architecture, code implementation, methodology part, potential use of the paper and etc. For books, briefly list out which parts are important to the research topic.
@@ -207,3 +209,7 @@ todo
 
 ### notes for det.
 - votenet
+
+## License
+
+Original work and modifications in this repository are licensed under [MITNC-1.1 (MIT + No Capture)](LICENSE) (`SPDX-License-Identifier: LicenseRef-MITNC-1.1`; source-available, not OSI Open Source). All text and data mining (TDM) rights under EU Directive 2019/790 Art. 4(3) and equivalent laws are reserved against Excluded Parties, while independent non-Excluded users retain ephemeral session rights under Section 2(d). Commits published prior to the adoption of `MITNC-1.1` remain governed by the repository's earlier MIT License.
